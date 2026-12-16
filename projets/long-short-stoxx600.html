@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Long/short bêta-neutre sur le STOXX 600 · Thomas Roujou</title>
+<meta name="description" content="Deux stratégies actions, A qui maximise le Sharpe et B qui ajoute une limite de perte maximale.">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="masthead">
+  <p class="kicker"><a href="../index.html">← Retour au portfolio</a></p>
+  <h1>Long/short bêta-neutre sur le STOXX 600</h1>
+  <p class="lead">Deux stratégies actions, A qui maximise le Sharpe et B qui ajoute une limite de perte maximale.</p>
+</header>
+<main>
+<section>
+  <h2><span class="num">1</span>La stratégie</h2>
+  <p>Chaque mois, les titres sont notés sur trois piliers (faible risque, rendement du dividende, momentum). On achète les 20 mieux notés et on vend les 20 moins bien notés. Le bêta est couvert par un future sur l’indice. La stratégie B réduit l’exposition quand la volatilité récente monte.</p>
+</section>
+<section>
+  <h2><span class="num">2</span>Les hypothèses</h2>
+  <p>Données Yahoo Finance, de 2011 à 2026. Frais&nbsp;: coût du short à ESTER + 40 bps et spread de 4 bps sur chaque achat ou vente.</p>
+</section>
+<section>
+  <h2><span class="num">3</span>Les résultats</h2>
+  <figure style="margin-right:0;margin-top:0;margin-bottom:0.8rem"><a href="../img/long-short.png"><img src="../img/long-short.png" alt="Valeur et perte maximale des stratégies A et B comparées au STOXX 600" style="max-width:100%;height:auto"></a><figcaption class="meta">Backtest après frais, en devise locale.</figcaption></figure><p>En échantillon, le Sharpe est de 1,03 pour A et 1,07 pour B, contre 0,61 pour le STOXX 600 dividendes réinvestis. En validation glissante, sans regard vers le futur, il tombe à 0,40 et 0,44.</p>
+</section>
+<section>
+  <h2><span class="num">4</span>Les limites</h2>
+  <p>Les paramètres ont été choisis sur l’historique qui sert à les évaluer. L’univers est la composition actuelle de l’indice (biais du survivant). Aucun coût d’emprunt par titre ni stop-loss n’est modélisé&nbsp;: un seul titre shorté explique le pire mois de A.</p>
+</section>
+<section>
+  <h2><span class="num">5</span>Mon rôle</h2>
+  <p>Projet mené à cinq. Ma partie porte sur le backend&nbsp;: sortir le moteur du notebook en module Python testé et l’exposer par une API.</p>
+  <p class="links"><a href="https://github.com/roujouthomas/kit-atelier-roujou/tree/main/long_short_stoxx600">Code et détails sur GitHub</a></p>
+</section>
+</main>
+<footer>
+  <p>Thomas Roujou · mis à jour en décembre 2026 · <a href="../index.html">portfolio</a> · <a href="https://github.com/roujouthomas/mon-portfolio">source de cette page</a></p>
+</footer>
+</body>
+</html>

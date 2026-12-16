@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prévision de la consommation électrique · Thomas Roujou</title>
+<meta name="description" content="Prévoir, la veille à midi, la consommation horaire de la France métropolitaine pour le lendemain.">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="masthead">
+  <p class="kicker"><a href="../index.html">← Retour au portfolio</a></p>
+  <h1>Prévision de la consommation électrique</h1>
+  <p class="lead">Prévoir, la veille à midi, la consommation horaire de la France métropolitaine pour le lendemain.</p>
+</header>
+<main>
+<section>
+  <h2><span class="num">1</span>La décision servie</h2>
+  <p>Aider le responsable de la prévision de RTE à faire mieux que la prévision J-1 actuelle.</p>
+</section>
+<section>
+  <h2><span class="num">2</span>Les données</h2>
+  <p>RTE éCO₂mix, données définitives de 2012 à 2025 (Licence Ouverte), et météo Open-Meteo. Entraînement sur 2012-2023, validation sur 2024, test 2025 gardé de côté.</p>
+</section>
+<section>
+  <h2><span class="num">3</span>Les résultats provisoires</h2>
+  <figure style="margin-right:0;margin-top:0;margin-bottom:0.8rem"><a href="../img/prevision-conso.png"><img src="../img/prevision-conso.png" alt="Erreur moyenne absolue des modèles sur la validation 2024" style="max-width:100%;height:auto"></a><figcaption class="meta">Erreur moyenne absolue sur 2024, en MW.</figcaption></figure><p>La régression linéaire réduit l’erreur de 26&nbsp;% par rapport au modèle naïf (2 388 contre 3 247 MW). Le gradient boosting avec météo atteint 1 514 MW, avec une météo observée, donc optimiste. Il ne bat pas encore la prévision de RTE corrigée de son écart (1 039 MW).</p>
+</section>
+<section>
+  <h2><span class="num">4</span>Équipe et suite</h2>
+  <p>Projet en cours, à trois, dont je suis le chef (spécialiste machine learning). Étape suivante&nbsp;: le modèle XGBoost et sa comparaison finale sur le jeu de test.</p>
+  <p class="links"><a href="https://github.com/roujouthomas/PROJET_Data_DDEFI_001">Code et détails sur GitHub</a></p>
+</section>
+</main>
+<footer>
+  <p>Thomas Roujou · mis à jour en décembre 2026 · <a href="../index.html">portfolio</a> · <a href="https://github.com/roujouthomas/mon-portfolio">source de cette page</a></p>
+</footer>
+</body>
+</html>

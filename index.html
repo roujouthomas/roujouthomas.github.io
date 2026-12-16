@@ -3,16 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Thomas Roujou · Ingénieur finance et mathematique appliqué</title>
-<meta name="description" content="Portfolio de Thomas Roujou, élève ingénieur Centrale Méditerranée, option DDEFI : projets de machine learning, CV, contact.">
+<title>Thomas Roujou · Mathématiques appliquées et finance quantitative</title>
+<meta name="description" content="Portfolio de Thomas Roujou, élève ingénieur à Centrale Méditerranée : projets 2026, CV, contact.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="masthead">
-  <p class="kicker">Centrale Méditerranée · option&nbsp;DDEFI · promotion 2027</p>
+  <p class="kicker">Centrale Méditerranée · mathématiques appliquées et finance quantitative · promotion&nbsp;2027</p>
   <h1>Thomas Roujou</h1>
   <p class="lead">Élève ingénieur en mathématiques appliquées à la finance. Je cherche un stage de fin d’études en finance de marché ou en finance quantitative à partir d’avril 2027.</p>
   <nav>
+    <a href="#profil">Profil</a>
     <a href="#projets">Projets</a>
     <a href="#parcours">Parcours</a>
     <a href="#competences">Compétences</a>
@@ -22,52 +23,65 @@
 </header>
 
 <main>
+<section id="profil">
+  <h2><span class="num">1</span>Profil</h2>
+  <p>Je me forme aux mathématiques appliquées et à la finance quantitative à Centrale Méditerranée, avec un passage à l’Instituto Superior Técnico de Lisbonne. En entreprise, j’ai travaillé sur la structuration de fonds QIS et solutions chez BNP Paribas Asset Management, puis, avant cela, auprès du desk de trading de dérivés actions de Crédit Agricole CIB.</p>
+  <p>Ce qui m’intéresse&nbsp;: les stratégies systématiques, les dérivés et le machine learning appliqué au risque. En dehors de la finance&nbsp;: boxe, rugby, course à pied, échecs, poker, saxophone et architecture.</p>
+</section>
+
 <section id="projets">
-  <h2><span class="num">1</span>Projets</h2>
-  <p class="intro">Chaque projet suit la même méthode&nbsp;: une décision à servir, une métrique, trois modèles comparés honnêtement, un dépôt qui tourne chez quelqu’un d’autre.</p>
+  <h2><span class="num">2</span>Projets 2026</h2>
 
   <article class="project">
-    <h3>Score de défaut de crédit <span class="tag">machine learning</span></h3>
-    <p class="meta">Octobre 2026 à mars 2027 · équipe de trois · Python, scikit-learn, XGBoost, FastAPI</p>
-    <p>Prédire le défaut de paiement de 30&nbsp;000 clients (données UCI) pour aider un analyste crédit à décider. Modèle naïf, régression logistique calibrée, gradient boosting, seuil fixé par les coûts d’erreur, API et surveillance de la dérive.</p>
-    <p class="links"><a href="https://github.com/roujouthomas/PROJET_Data_DDEFI_001">Dépôt GitHub</a> · <a href="projets/MonProjetData.html">Fiche du projet</a></p>
+    <h3>Long/short actions bêta-neutre sur le STOXX 600 <span class="tag">finance quantitative</span></h3>
+    <p class="meta">Équipe de cinq · Python, pandas, NumPy, API</p>
+    <p>Sélection mensuelle de 20 titres à l’achat et 20 à la vente, couverture du bêta par future, frais inclus. Sharpe de 1,03 en échantillon pour la stratégie principale, 0,40 en validation glissante. Ma partie&nbsp;: le backend (moteur en module Python et API).</p>
+    <p class="links"><a href="projets/long-short-stoxx600.html">Présentation</a> · <a href="https://github.com/roujouthomas/kit-atelier-roujou">Dépôt GitHub</a></p>
   </article>
 
   <article class="project">
-    <h3>Titre du deuxième projet <span class="tag">finance</span></h3>
-    <p class="meta">Dates · seul ou en équipe · outils</p>
-    <p>Trois phrases&nbsp;: le problème, ce que vous avez fait, ce que ça a donné (un chiffre, avec son intervalle).</p>
-    <p class="links"><a href="#">Dépôt GitHub</a></p>
+    <h3>Prévision de la consommation électrique française <span class="tag">machine learning</span></h3>
+    <p class="meta">Équipe de trois, chef de projet · Python, scikit-learn, données RTE et météo</p>
+    <p>Prévoir la veille à midi la consommation horaire du lendemain et se mesurer à la prévision J-1 de RTE, avec une coupe chronologique et des tests contre les fuites de données. Projet en cours.</p>
+    <p class="links"><a href="projets/prevision-consommation.html">Présentation</a> · <a href="https://github.com/roujouthomas/PROJET_Data_DDEFI_001">Dépôt GitHub</a></p>
+  </article>
+
+  <article class="project">
+    <h3>Probabilité de défaut avec TabPFN <span class="tag">risque de crédit</span></h3>
+    <p class="meta">Projet de recherche avec EY QAS · Python, XGBoost, TabPFN</p>
+    <p>Comparaison d’un modèle fondation pour données tabulaires (TabPFN) à XGBoost pour estimer des probabilités de défaut.</p>
   </article>
 </section>
 
 <section id="parcours">
-  <h2><span class="num">2</span>Parcours</h2>
+  <h2><span class="num">3</span>Parcours</h2>
   <dl class="timeline">
-    <dt>2023 à 2027</dt><dd><b>Centrale Méditerranée</b>, diplôme d’ingénieur, option DDEFI (data et finance).</dd>
-    <dt>Été 2026</dt><dd><b>Stage</b>, entreprise, ville. Une phrase sur ce que vous avez livré.</dd>
-    <dt>2021 à 2023</dt><dd><b>Classes préparatoires</b>, lycée, ville.</dd>
+    <dt>2023 à 2027</dt><dd><b>Centrale Méditerranée</b> (Marseille), diplôme d’ingénieur, majeure mathématiques appliquées et finance quantitative.</dd>
+    <dt>Févr. à juil. 2026</dt><dd><b>BNP Paribas Asset Management</b>, Paris, stage en structuration de fonds QIS et solutions&nbsp;: lancement et restructuration de fonds, revue de stratégies, appui au pricing et à la valorisation.</dd>
+    <dt>Juil. 2025 à janv. 2026</dt><dd><b>Crédit Agricole CIB</b>, Paris, stage Business Manager, trading de dérivés actions&nbsp;: reporting de gestion et tableau de bord Streamlit.</dd>
+    <dt>2025</dt><dd><b>Instituto Superior Técnico</b> (Lisbonne), mathématiques appliquées.</dd>
+    <dt>2021 à 2023</dt><dd><b>Classes préparatoires</b> MPSI/MP, Orléans.</dd>
+    <dt>Associatif</dt><dd><b>KSI Centrale Marseille</b> (Junior-Entreprise), responsable événementiel.</dd>
   </dl>
 </section>
 
 <section id="competences">
-  <h2><span class="num">3</span>Compétences</h2>
+  <h2><span class="num">4</span>Compétences</h2>
   <table class="skills">
-    <tr><th>Programmation</th><td>Python (pandas, scikit-learn, XGBoost), SQL, Git et GitHub, tests et intégration continue</td></tr>
-    <tr><th>Mathématiques</th><td>Régression, vraisemblance, optimisation convexe, séries temporelles, probabilités</td></tr>
-    <tr><th>Finance</th><td>Risque de crédit, valorisation, gestion de portefeuille</td></tr>
-    <tr><th>Langues</th><td>Français (natif), anglais (C1), autre</td></tr>
+    <tr><th>Programmation</th><td>Python (pandas, scikit-learn, seaborn, Streamlit), SQL, Java, MATLAB, VBA, OCaml, FreeFem</td></tr>
+    <tr><th>Mathématiques</th><td>Processus et calcul stochastiques, statistiques, optimisation, machine learning</td></tr>
+    <tr><th>Finance</th><td>Produits structurés et stratégies QIS, dérivés, calibration du modèle de Heston, risque de crédit</td></tr>
+    <tr><th>Langues</th><td>Français (natif), anglais (courant), italien (notions)</td></tr>
   </table>
 </section>
 
 <section id="contact">
-  <h2><span class="num">4</span>Contact</h2>
-  <p><a href="mailto:prenom.nom@centrale-med.fr">prenom.nom@centrale-med.fr</a> · <a href="https://www.linkedin.com/in/votre-profil">LinkedIn</a> · <a href="https://github.com/roujouthomas">GitHub</a> · <a href="https://www.kaggle.com/votre-compte">Kaggle</a></p>
+  <h2><span class="num">5</span>Contact</h2>
+  <p><a href="mailto:thomasroujouu@gmail.com">thomasroujouu@gmail.com</a> · <a href="https://github.com/roujouthomas">GitHub</a></p>
 </section>
 </main>
-
 <footer>
-  <p>Thomas Roujou · mis à jour en décembre 2026 · <a href="https://github.com/roujouthomas/mon-portfolio">source de cette page</a></p>
+  <p>Thomas Roujou · mis à jour en décembre 2026 · <a href="#">haut de page</a> · <a href="https://github.com/roujouthomas/mon-portfolio">source de cette page</a></p>
 </footer>
 </body>
 </html>
